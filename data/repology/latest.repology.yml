@@ -22,7 +22,7 @@
   visiblename: oxker
   version: 0.13.4
   origversion: 0.13.4-alt1
-  status: newest
+  status: outdated
   summary: A simple tui to view and control docker containers
   maintainers:
     - sirius@altlinux.org
@@ -34,9 +34,9 @@
   srcname: oxker
   binname: oxker
   visiblename: oxker
-  version: 0.13.3
-  origversion: 0.13.3-1
-  status: outdated
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
   summary: A simple TUI to view & control Docker containers
   maintainers:
     - orhun@aur
@@ -46,8 +46,8 @@
   srcname: oxker-bin
   binname: oxker-bin
   visiblename: oxker-bin
-  version: 0.13.4
-  origversion: 0.13.4-1
+  version: 0.14.0
+  origversion: 0.14.0-1
   status: newest
   summary: A simple TUI to view & control Docker containers
   maintainers:
@@ -69,14 +69,14 @@
 - repo: crates_io
   srcname: oxker
   visiblename: oxker
-  version: 0.13.4
+  version: 0.14.0
   origversion: null
   status: newest
   summary: A simple tui to view & control docker containers
 - repo: homebrew
   srcname: oxker
   visiblename: oxker
-  version: 0.13.4
+  version: 0.14.0
   origversion: null
   status: newest
   summary: Terminal User Interface (TUI) to view & control docker containers
@@ -93,7 +93,7 @@
   visiblename: oxker
   version: 0.13.4
   origversion: null
-  status: newest
+  status: outdated
   summary: A simple tui to view & control docker containers
   maintainers:
     - sikmir@github
@@ -156,12 +156,23 @@
     - dawkins.chris.dev@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: oxker
+  visiblename: oxker
+  version: 0.13.4
+  origversion: null
+  status: outdated
+  summary: Simple TUI to view & control docker containers
+  maintainers:
+    - dawkins.chris.dev@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: oxker
   visiblename: oxker
   version: 0.13.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Simple TUI to view & control docker containers
   maintainers:
     - dawkins.chris.dev@gmail.com
