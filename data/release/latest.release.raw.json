@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1531784,
       "digest": "sha256:01aef5c32047416cfa529f1ab8761e135fc612f1bf680b360820dc339461e120",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-13T14:58:11Z",
       "updated_at": "2026-12-13T14:58:11Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_0.14.0-1_amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1338404,
       "digest": "sha256:fa29fa1ddcae1af7ece6141d202409555b82aa2cd5a0200d8e61762107b46b0d",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-13T14:58:13Z",
       "updated_at": "2026-12-13T14:58:13Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_0.14.0-1_arm64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1712025,
       "digest": "sha256:1e73897e93d36e0ba6c27f21b479ea369eb95a1e084627013ba0106e2554b3a4",
-      "download_count": 26,
+      "download_count": 43,
       "created_at": "2026-12-13T14:58:09Z",
       "updated_at": "2026-12-13T14:58:09Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_apple_darwin_aarch64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1877923,
       "digest": "sha256:6b2b8cff887a91d7c0d35f650a3e426c1456dad5027bf5166c37dc00c1371768",
-      "download_count": 28,
+      "download_count": 34,
       "created_at": "2026-12-13T14:58:08Z",
       "updated_at": "2026-12-13T14:58:08Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_linux_aarch64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1952505,
       "digest": "sha256:d2b2291401cc31e7e822855ae67b727fa5a115dff8dc8b4b7bf899bc4024f63f",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-13T14:58:07Z",
       "updated_at": "2026-12-13T14:58:08Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_linux_armv6.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2025550,
       "digest": "sha256:9537d9e0a77ac341308cc1400fbac6455fd2f76ec78f58f85d171241a72ba395",
-      "download_count": 146,
+      "download_count": 328,
       "created_at": "2026-12-13T14:58:06Z",
       "updated_at": "2026-12-13T14:58:07Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_linux_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1914465,
       "digest": "sha256:8ba6e6bb13800a7628599bd1ba94849ef9015a37f36191f1ccfad04468f49bdf",
-      "download_count": 20,
+      "download_count": 27,
       "created_at": "2026-12-13T14:58:10Z",
       "updated_at": "2026-12-13T14:58:10Z",
       "browser_download_url": "https://github.com/mrjackwills/oxker/releases/download/v0.14.0/oxker_windows_x86_64.zip"
