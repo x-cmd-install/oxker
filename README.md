@@ -37,7 +37,7 @@ Total: **17,590** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,109 · **Forks**: 64 · **Open issues**: 77 · **Contributors**: 12
+- **Stars**: 2,110 · **Forks**: 64 · **Open issues**: 77 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **17,590** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 0 | 0 | 1 | 62 |
-| last60d | 2026-10-20 | 1 | 2 | 0 | 1 | 2 | 63 |
-| 90d | 2026-09-20 | 1 | 3 | 2 | 3 | 3 | 64 |
-| last180d | 2026-06-22 | 3 | 3 | 2 | 3 | 3 | 103 |
-| 360d | 2025-12-24 | 6 | 3 | 2 | 8 | 5 | 143 |
-| last720d | 2024-12-29 | 15 | 3 | 3 | 20 | 16 | 322 |
+| 30d | 2026-11-20 | 1 | 1 | 0 | 0 | 1 | 61 |
+| last60d | 2026-10-21 | 1 | 2 | 0 | 1 | 2 | 63 |
+| 90d | 2026-09-21 | 1 | 3 | 2 | 3 | 3 | 64 |
+| last180d | 2026-06-23 | 3 | 3 | 2 | 3 | 3 | 103 |
+| 360d | 2025-12-25 | 6 | 3 | 2 | 8 | 5 | 143 |
+| last720d | 2024-12-30 | 15 | 3 | 3 | 20 | 16 | 322 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for oxker lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:11:51Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:43Z._
