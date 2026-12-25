@@ -91,9 +91,9 @@
   srcname: devel/oxker
   binname: oxker
   visiblename: oxker
-  version: 0.13.4
+  version: 0.14.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A simple tui to view & control docker containers
   maintainers:
     - sikmir@github
@@ -188,3 +188,39 @@
     - rizitis@gmail.com
   categories:
     - system
+- repo: vaur
+  srcname: oxker
+  binname: oxker
+  visiblename: oxker
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
+  summary: A simple TUI to view & control Docker containers
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: oxker-bin
+  binname: oxker-bin
+  visiblename: oxker-bin
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
+  summary: A simple TUI to view & control Docker containers
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: oxker-git
+  binname: oxker-git
+  visiblename: oxker-git
+  version: 0.10.2.r0.ge158522
+  origversion: 0.10.2.r0.ge158522-1
+  status: rolling
+  summary: A simple TUI to view & control Docker containers
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
